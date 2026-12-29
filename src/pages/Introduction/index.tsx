@@ -7,7 +7,6 @@ import animationData from '../../lotties/rocket-animation.json';
 import { useTranslation } from 'react-i18next';
 import * as C from './styles';
 
-import ProfilePic from '../../assets/images/profile-pic.png';
 
 const defaultOptions = {
   loop: true,
@@ -53,10 +52,6 @@ const Introduction: React.FC = () => {
           </a>
         </C.PerfilSocialMedia>
       </C.PerfilContainer>
-
-      <C.ProfilePicContainer>
-        <C.ProfilePicImage src={ProfilePic} />
-      </C.ProfilePicContainer>
 
       <C.OfficeContainer>
         <C.OfficeContainerHeader>
