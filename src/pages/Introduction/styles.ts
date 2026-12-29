@@ -59,27 +59,6 @@ export const PerfilSocialMedia = styled.div`
   }
 `;
 
-export const ProfilePicContainer = styled.div`
-  position: relative;
-  align-self: stretch;
-  z-index: 1;
-`;
-
-export const ProfilePicImage = styled.img`
-  position: absolute;
-  bottom: -2rem;
-  left: -6rem;
-  height: 100%;
-
-  @media(max-width: 1300px) {
-    height: 90%;
-  }
-
-  @media(max-width: 1000px) {
-    height: 80%;
-  }
-`;
-
 export const OfficeContainer = styled.div`
   margin: 6rem 1rem;
   z-index: 100;
