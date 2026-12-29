@@ -2,7 +2,6 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import ArrowForwardIcon from '@material-ui/icons/ArrowForward';
 import Card from '../../components/Card';
-import Project from '../../components/Project';
 import CustomText from '../../components/CustomText';
 import CustomLink from '../../components/CustomLink';
 import { CategoryEnum } from '../../@types/CategoryEnum';
@@ -12,7 +11,7 @@ import projectsJson from '../../assets/data/projects.json';
 
 import { 
   Container, CardContainer, ExploreMoreAndProjectsContainer, ExploreMoreHeader,
-  ExploreMoreContent, ExploreMore, Line, ProjectsContent
+  ExploreMoreContent, ExploreMore, Line
 } from './styles';
 
 const Portfolio: React.FC = () => {
